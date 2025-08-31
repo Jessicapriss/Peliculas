@@ -1,0 +1,13 @@
+C:\Users\User\source\repos\crud\vistas\obj\Debug\vistas.csproj.AssemblyReference.cache
+C:\Users\User\source\repos\crud\vistas\obj\Debug\vistas.frmPeliculas.resources
+C:\Users\User\source\repos\crud\vistas\obj\Debug\vistas.Properties.Resources.resources
+C:\Users\User\source\repos\crud\vistas\obj\Debug\vistas.csproj.GenerateResource.cache
+C:\Users\User\source\repos\crud\vistas\obj\Debug\vistas.csproj.CoreCompileInputs.cache
+C:\Users\User\source\repos\crud\vistas\bin\Debug\vistas.exe.config
+C:\Users\User\source\repos\crud\vistas\bin\Debug\vistas.exe
+C:\Users\User\source\repos\crud\vistas\bin\Debug\vistas.pdb
+C:\Users\User\source\repos\crud\vistas\bin\Debug\Modelo.dll
+C:\Users\User\source\repos\crud\vistas\bin\Debug\Modelo.pdb
+C:\Users\User\source\repos\crud\vistas\obj\Debug\vistas.csproj.Up2Date
+C:\Users\User\source\repos\crud\vistas\obj\Debug\vistas.exe
+C:\Users\User\source\repos\crud\vistas\obj\Debug\vistas.pdb
